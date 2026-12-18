@@ -1,0 +1,268 @@
+/* Clinic theme: DARK teal over Purple Admin. Loaded after style.css. */
+:root {
+    color-scheme: dark; /* dark date/time pickers, scrollbars, form controls */
+
+    --c-dark: #0b4f4a;
+    --c-main: #14b8a6;
+    --c-light: #2dd4bf;
+
+    --bg: #0a1514;
+    --surface: #111f1e;
+    --surface-2: #172a29;
+    --border: #223836;
+    --text: #e6f2f0;
+    --muted: #8fa8a5;
+    --accent-soft: rgba(20, 184, 166, .14);
+
+    --bs-primary: #14b8a6;
+    --bs-primary-rgb: 20, 184, 166;
+    --bs-body-bg: #0a1514;
+    --bs-body-color: #e6f2f0;
+    --bs-border-color: #223836;
+    --bs-link-color: #2dd4bf;
+    --bs-link-hover-color: #5eead4;
+}
+
+/* Base */
+body,
+.container-scroller,
+.page-body-wrapper,
+.content-wrapper {
+    background: var(--bg) !important;
+    color: var(--text);
+}
+h1, h2, h3, h4, h5, h6,
+.page-title,
+.card-title,
+.card .card-title,
+.text-black,
+.navbar .text-black {
+    color: var(--text) !important;
+}
+.text-muted,
+.card-description,
+.text-secondary,
+.text-gray {
+    color: var(--muted) !important;
+}
+hr { border-color: var(--border); }
+a { color: var(--c-light); }
+a:hover { color: #5eead4; }
+label { color: var(--text); }
+
+/* Navbar */
+.navbar,
+.navbar .navbar-brand-wrapper,
+.navbar .navbar-menu-wrapper {
+    background: var(--surface) !important;
+    border-bottom: 1px solid var(--border);
+    box-shadow: none;
+}
+.navbar .navbar-brand-wrapper .navbar-brand {
+    color: var(--c-light);
+    font-weight: 700;
+    font-size: 20px;
+    text-decoration: none;
+}
+.navbar .navbar-brand-wrapper .navbar-brand i { color: var(--c-main); font-size: 26px; }
+.navbar .navbar-menu-wrapper .navbar-toggler,
+.navbar .navbar-menu-wrapper .navbar-nav .nav-item .nav-link,
+.navbar .navbar-menu-wrapper .navbar-nav .nav-item .nav-link i {
+    color: var(--text);
+}
+.navbar .navbar-menu-wrapper .search-field .input-group input { color: var(--text); background: transparent; }
+.navbar .navbar-menu-wrapper .search-field .input-group input::placeholder { color: var(--muted); }
+.navbar .navbar-menu-wrapper .search-field .input-group .input-group-text { color: var(--muted); }
+
+/* Dropdowns */
+.dropdown-menu,
+.navbar .navbar-dropdown {
+    background: var(--surface-2) !important;
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .5);
+}
+.dropdown-item,
+.navbar .navbar-dropdown .dropdown-item { color: var(--text); }
+.dropdown-item:hover,
+.dropdown-item:focus { background: var(--accent-soft); color: var(--c-light); }
+.dropdown-divider { border-color: var(--border); }
+.navbar .navbar-dropdown h6 { color: var(--text); }
+
+/* Sidebar */
+.sidebar { background: var(--surface) !important; border-right: 1px solid var(--border); }
+.sidebar .nav .nav-item .nav-link { color: var(--muted); transition: padding-left .2s, background .2s; }
+.sidebar .nav .nav-item .nav-link .menu-title,
+.sidebar .nav .nav-item .nav-link i.menu-icon,
+.sidebar .nav .nav-item .nav-link i.menu-arrow { color: var(--muted) !important; }
+.sidebar .nav .nav-item.nav-profile .nav-link .nav-profile-text span { color: var(--text); }
+.sidebar .nav .nav-item:hover > .nav-link { background: var(--accent-soft); padding-left: 1.6rem; }
+.sidebar .nav .nav-item:hover > .nav-link .menu-title,
+.sidebar .nav .nav-item:hover > .nav-link i.menu-icon,
+.sidebar .nav .nav-item.active > .nav-link .menu-title,
+.sidebar .nav .nav-item.active > .nav-link i.menu-icon {
+    color: var(--c-light) !important;
+}
+.sidebar .nav .nav-item.active > .nav-link { background: var(--accent-soft); }
+
+/* Cards */
+.card {
+    background: var(--surface) !important;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .35);
+}
+.card .card-body { color: var(--text); }
+
+/* Gradients and buttons */
+.bg-gradient-primary,
+.btn-gradient-primary,
+.badge-gradient-primary,
+.page-title-icon.bg-gradient-primary {
+    background: linear-gradient(to right, var(--c-light), var(--c-dark)) !important;
+}
+.btn-gradient-primary {
+    border: 0;
+    color: #fff;
+    transition: transform .2s, box-shadow .2s, filter .2s;
+}
+.btn-gradient-primary:hover,
+.btn-gradient-primary:focus {
+    color: #fff;
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(20, 184, 166, .35);
+}
+.text-primary { color: var(--c-light) !important; }
+.btn-primary { background: var(--c-dark); border-color: var(--c-dark); color: #fff; }
+.btn-primary:hover { background: var(--c-main); border-color: var(--c-main); }
+.btn-outline-primary { color: var(--c-light); border-color: var(--c-main); }
+.btn-outline-primary:hover { background: var(--c-main); border-color: var(--c-main); color: #06201d; }
+.btn-outline-danger { color: #f87171; border-color: #b91c1c; }
+.btn-outline-danger:hover { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+.btn-light { background: var(--surface-2); border-color: var(--border); color: var(--text); }
+.btn-light:hover { background: var(--border); color: var(--text); }
+
+/* Forms */
+.form-control,
+.form-select,
+select.form-control,
+textarea.form-control {
+    background-color: #0d1a19 !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border);
+}
+.form-control::placeholder { color: var(--muted); }
+.form-control:focus,
+.form-select:focus {
+    background-color: #0d1a19 !important;
+    border-color: var(--c-main);
+    box-shadow: 0 0 0 .2rem rgba(20, 184, 166, .25);
+}
+.form-control:disabled,
+.form-select:disabled { background-color: var(--surface-2) !important; color: var(--muted) !important; }
+.form-check-input { background-color: #0d1a19; border-color: var(--border); }
+.form-check-input:checked { background-color: var(--c-main); border-color: var(--c-main); }
+.form-check .form-check-input:checked + .input-helper:before { background: var(--c-main); border-color: var(--c-main); }
+.input-group-text { background: var(--surface-2); border-color: var(--border); color: var(--muted); }
+
+/* Tables */
+.table {
+    --bs-table-color: var(--text);
+    --bs-table-bg: transparent;
+    --bs-table-border-color: var(--border);
+    --bs-table-hover-bg: rgba(20, 184, 166, .1);
+    --bs-table-hover-color: var(--text);
+    color: var(--text);
+}
+.table thead th { color: var(--muted); border-color: var(--border); }
+.table td,
+.table th { border-color: var(--border); color: var(--text); }
+.table-hover tbody tr:hover { background: rgba(20, 184, 166, .1); }
+
+/* Alerts */
+.alert { border-radius: 10px; }
+.alert-success { background: rgba(34, 197, 94, .12); border-color: rgba(34, 197, 94, .35); color: #86efac; }
+.alert-danger { background: rgba(239, 68, 68, .12); border-color: rgba(239, 68, 68, .35); color: #fca5a5; }
+.alert-warning { background: rgba(245, 158, 11, .12); border-color: rgba(245, 158, 11, .35); color: #fcd34d; }
+
+/* Misc */
+.breadcrumb { background: transparent; }
+.breadcrumb-item, .breadcrumb-item.active { color: var(--muted); }
+.modal-content { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+.page-link { background: var(--surface); border-color: var(--border); color: var(--c-light); }
+.page-item.active .page-link { background: var(--c-main); border-color: var(--c-main); color: #06201d; }
+.footer { background: var(--surface); color: var(--muted); border-top: 1px solid var(--border); }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #2f4f4c; }
+
+/* Entrance animation for cards */
+.content-wrapper .card,
+.content-wrapper .page-header {
+    animation: clinicFadeUp .5s ease both;
+}
+@keyframes clinicFadeUp {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .content-wrapper .card,
+    .content-wrapper .page-header { animation: none; }
+    .btn-gradient-primary:hover { transform: none; }
+}
+
+
+/* ===== Fix: white hover / active backgrounds ===== */
+
+/* Sidebar items (the <li> itself and its link) */
+.sidebar .nav .nav-item,
+.sidebar .nav .nav-item .nav-link,
+.sidebar .nav.sub-menu .nav-item .nav-link {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+.sidebar .nav .nav-item:hover,
+.sidebar .nav .nav-item.active,
+.sidebar .nav .nav-item.nav-profile:hover {
+    background: var(--accent-soft) !important;
+    box-shadow: none !important;
+}
+.sidebar .nav .nav-item:hover > .nav-link,
+.sidebar .nav .nav-item.active > .nav-link,
+.sidebar .nav .nav-item .nav-link:hover,
+.sidebar .nav .nav-item .nav-link.active {
+    background: transparent !important;
+    color: var(--c-light) !important;
+}
+.sidebar .nav.sub-menu .nav-item .nav-link:hover,
+.sidebar .nav.sub-menu .nav-item .nav-link.active {
+    color: var(--c-light) !important;
+}
+
+/* Navbar icons / profile on hover */
+.navbar .navbar-menu-wrapper .navbar-nav .nav-item .nav-link:hover,
+.navbar .navbar-menu-wrapper .navbar-nav .nav-item.show > .nav-link {
+    background: var(--accent-soft) !important;
+    color: var(--c-light) !important;
+}
+
+/* Tabs, pills, list groups, active dropdown rows */
+.nav-tabs { border-color: var(--border); }
+.nav-tabs .nav-link { color: var(--muted); background: transparent; border-color: transparent; }
+.nav-tabs .nav-link:hover { color: var(--c-light); border-color: var(--border); }
+.nav-tabs .nav-link.active,
+.nav-tabs .nav-item.show .nav-link {
+    background: var(--surface) !important;
+    color: var(--c-light) !important;
+    border-color: var(--border) var(--border) var(--surface);
+}
+.nav-pills .nav-link { color: var(--muted); }
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link { background: var(--c-dark) !important; color: #fff !important; }
+.list-group-item { background: var(--surface); color: var(--text); border-color: var(--border); }
+.list-group-item:hover { background: var(--accent-soft); }
+.dropdown-item.active,
+.dropdown-item:active { background: var(--c-dark) !important; color: #fff !important; }
+.preview-list .preview-item:hover { background: var(--accent-soft) !important; }
